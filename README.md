@@ -1,80 +1,119 @@
-# Girlenio Gomes
+<!-- Perfil GitHub de Girlenio Gomes: visual escuro, animações leves e conteúdo para recrutadores. -->
 
-<p align="left">
-  <strong>Estudante de Ciência da Computação | Desenvolvedor em formação | Java • Web • APIs</strong>
-</p>
+<div align="center">
 
-<p align="left">
-  Busco uma oportunidade de estágio em desenvolvimento de software para aplicar meus conhecimentos, aprender com um time de tecnologia e contribuir na construção de soluções úteis.
-</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:10172A,45:312E81,100:06B6D4&height=210&section=header&text=Girlenio%20Gomes&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Transformando%20ideias%20em%20código&descSize=18&descAlignY=60&animation=fadeIn" />
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/girlenio-gomes-191a163a6/">LinkedIn</a> •
-  <a href="mailto:girleniogomesdev@gmail.com">E-mail</a>
-</p>
+<a href="https://readme-typing-svg.herokuapp.com">
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=19&pause=1100&color=22D3EE&center=true&vCenter=true&width=700&lines=Estudante+de+Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o;Desenvolvedor+em+forma%C3%A7%C3%A3o;Java+%7C+JavaScript+%7C+React+%7C+Angular;Aprendendo%2C+construindo+e+evoluindo+sempre!" alt="Animação de apresentação" />
+</a>
 
----
+<br/>
 
-## Sobre mim
+<a href="https://www.linkedin.com/in/girlenio-gomes-191a163a6/"><img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:girleniogomesdev@gmail.com"><img src="https://img.shields.io/badge/E--mail-Falar_comigo-06B6D4?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://github.com/GirlenioGomesDev"><img src="https://img.shields.io/badge/GitHub-Meus_repositórios-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 
-- 🎓 Graduando em Ciência da Computação na UNINASSAU.
-- 💻 Tenho experiência acadêmica e prática com desenvolvimento web e aplicações mobile.
-- 🔧 Trabalho com interfaces, integração de APIs, organização de serviços, autenticação e persistência de dados.
-- ☕ Estudando Java e aprofundando meus conhecimentos em desenvolvimento backend.
-- 🤝 Tenho interesse em oportunidades de estágio nas áreas de desenvolvimento backend ou full stack.
-
-## Tecnologias e ferramentas
-
-**Linguagens**
-  
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=222)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-**Frameworks, bibliotecas e ferramentas**
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![Ionic](https://img.shields.io/badge/Ionic-3880FF?style=flat-square&logo=ionic&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-
-## Projetos em destaque
-
-### [Barbearia Assis](https://github.com/GirlenioGomesDev/Barbearia-Assis)
-Site institucional com painel administrativo e solicitação de agendamento via WhatsApp. Projeto com React, TypeScript, Cloudflare Workers, KV e R2.
-
-### [PetNear](https://github.com/GirlenioGomesDev/Projeto-Front-end-faculdade)
-Aplicação web para busca de Pet Shops e agendamento demonstrativo. Desenvolvi funcionalidades de mapa, integração com APIs, autenticação, proteção de rotas e tratamento de estados da interface.
-
-### [Ritmo Fit](https://github.com/GirlenioGomesDev/projeto-ionic-mobile)
-Aplicativo mobile acadêmico desenvolvido com Ionic e Angular. Minha atuação inclui biblioteca de exercícios, integração com a API wger, pesquisa, paginação e tela de detalhes.
-
-### [HelpDesk Pro](https://github.com/GirlenioGomesDev/helpdesk-pro)
-Projeto de portfólio em planejamento, desenvolvido em dupla. A proposta é construir uma plataforma de chamados com Java, Spring Boot, React e PostgreSQL. Atualmente, o repositório reúne documentação e planejamento, sem implementação de código.
-
-## Atuação e aprendizado
-
-- Desenvolvimento de interfaces responsivas.
-- Consumo e integração de APIs REST.
-- Autenticação, gerenciamento de sessão e proteção de rotas.
-- Organização de código em componentes e serviços.
-- Persistência de dados no navegador e bancos de dados relacionais.
-- Versionamento com Git e colaboração por meio de branches e Pull Requests.
-
-## GitHub
-
-<p align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=GirlenioGomesDev&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" alt="Estatísticas do GitHub de Girlenio Gomes" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GirlenioGomesDev&layout=compact&theme=transparent&hide_border=true" alt="Linguagens mais utilizadas" />
-</p>
+</div>
 
 ---
 
-<p align="center">
-  Obrigado por visitar meu perfil! Estou aberto a oportunidades de estágio e conexões na área de tecnologia.
-</p>
+## 👨‍💻 Um pouco sobre mim
+
+~~~java
+public class Girlenio {
+    String curso = "Ciência da Computação — UNINASSAU";
+    String foco = "Desenvolvimento Backend e Full Stack";
+    String objetivo = "Conquistar uma oportunidade de estágio";
+
+    void evoluir() {
+        while (true) {
+            estudar();
+            praticar();
+            construirProjetos();
+        }
+    }
+}
+~~~
+
+Gosto de aprender colocando a mão no código. Nos projetos, já trabalhei com interfaces web e mobile, consumo de APIs, autenticação, organização de serviços e persistência de dados.
+
+🎯 **Meu próximo passo:** crescer como desenvolvedor, fortalecer minha base em Java e backend e contribuir com projetos reais em um time de tecnologia.
+
+## 🧰 Minha caixa de ferramentas
+
+<div align="center">
+
+### Linguagens
+<img src="https://skillicons.dev/icons?i=java,js,ts,html,css&theme=dark" alt="Java, JavaScript, TypeScript, HTML e CSS" />
+
+### Frameworks e desenvolvimento
+<img src="https://skillicons.dev/icons?i=react,angular,ionic,nodejs&theme=dark" alt="React, Angular, Ionic e Node.js" />
+
+### Banco de dados e ferramentas
+<img src="https://skillicons.dev/icons?i=mysql,git,github,vscode&theme=dark" alt="MySQL, Git, GitHub e VS Code" />
+
+</div>
+
+<sub>Estou em constante evolução: algumas tecnologias fazem parte de projetos práticos e outras estão no meu roteiro de estudos.</sub>
+
+---
+
+## 🚀 Projetos que estou construindo
+
+<div align="center">
+
+<a href="https://github.com/GirlenioGomesDev/Barbearia-Assis"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=GirlenioGomesDev&repo=Barbearia-Assis&theme=tokyonight&hide_border=true&border_radius=12" /></a>
+<a href="https://github.com/GirlenioGomesDev/Projeto-Front-end-faculdade"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=GirlenioGomesDev&repo=Projeto-Front-end-faculdade&theme=tokyonight&hide_border=true&border_radius=12" /></a>
+<a href="https://github.com/GirlenioGomesDev/projeto-ionic-mobile"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=GirlenioGomesDev&repo=projeto-ionic-mobile&theme=tokyonight&hide_border=true&border_radius=12" /></a>
+<a href="https://github.com/GirlenioGomesDev/helpdesk-pro"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=GirlenioGomesDev&repo=helpdesk-pro&theme=tokyonight&hide_border=true&border_radius=12" /></a>
+
+</div>
+
+### 🔎 O que você encontra nesses projetos?
+
+| Projeto | O que desenvolvi / proposta | Tecnologias |
+|---|---|---|
+| [Barbearia Assis](https://github.com/GirlenioGomesDev/Barbearia-Assis) | Site institucional, painel administrativo e solicitação de agendamento pelo WhatsApp. | React, TypeScript, Cloudflare |
+| [PetNear](https://github.com/GirlenioGomesDev/Projeto-Front-end-faculdade) | Mapa, integração com APIs, autenticação e proteção de rotas. | React, JavaScript, Leaflet |
+| [Ritmo Fit](https://github.com/GirlenioGomesDev/projeto-ionic-mobile) | Biblioteca de exercícios, busca, paginação e detalhes integrados à API wger. | Ionic, Angular, TypeScript |
+| [HelpDesk Pro](https://github.com/GirlenioGomesDev/helpdesk-pro) | Planejamento em dupla de uma plataforma de chamados; repositório atualmente focado em documentação. | Java, Spring Boot, React (previstos) |
+
+---
+
+## 📊 Meu cantinho no GitHub
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=GirlenioGomesDev&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12&rank_icon=github" alt="Estatísticas do GitHub" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GirlenioGomesDev&layout=compact&theme=tokyonight&hide_border=true&border_radius=12" alt="Linguagens mais utilizadas nos repositórios" />
+
+<img width="70%" src="https://streak-stats.demolab.com?user=GirlenioGomesDev&theme=tokyonight&hide_border=true&border_radius=12" alt="Sequência de contribuições no GitHub" />
+
+</div>
+
+---
+
+## 🌱 O que estou desenvolvendo em mim
+
+- ☕ Fortalecendo a lógica e a programação com Java.
+- 🧩 Aprimorando a construção e integração de APIs.
+- 🗃️ Evoluindo em SQL e modelagem de dados.
+- 🤝 Aprendendo cada vez mais sobre colaboração, Git e Pull Requests.
+- 🛠️ Construindo projetos para transformar conhecimento em experiência prática.
+
+## 🤝 Bora trocar uma ideia?
+
+Estou buscando uma oportunidade de **estágio em desenvolvimento de software** e aberto a conhecer pessoas, aprender com a comunidade e colaborar em projetos.
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/girlenio-gomes-191a163a6/"><img src="https://img.shields.io/badge/Vamos_conversar!-0EA5E9?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+
+<br/><br/>
+
+<sub>“A melhor maneira de aprender a programar é construindo.” 💙</sub>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:312E81,100:10172A&height=110&section=footer" />
+
+</div>
